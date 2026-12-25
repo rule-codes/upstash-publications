@@ -1,4 +1,4 @@
-# upstash
+# upstash-publications
 
 Use this package when you write a package for an Upstash service and need the shared Upstash namespace to put it in.
 
@@ -8,8 +8,8 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 
 ## Install
 
-- `.package(url: "https://github.com/rule-codes/upstash", branch: "main")`
-- `.product(name: "Upstash", package: "upstash")`
+- `.package(url: "https://github.com/rule-codes/upstash-publications", branch: "main")`
+- `.product(name: "Upstash", package: "upstash-publications")`
 
 ## Products
 
